@@ -182,3 +182,7 @@ Bu kılavuz, topluluk katkısıyla büyür. Yeni bakım prosedürleri, arıza se
   <i>"Bilgi paylaşıldıkça çoğalır, İHA'lar kanad açtıkça özgürleşir."</i><br><br>
   <strong>arch-yunus tarafından ⚔️ ile geliştirilmiştir.</strong>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
