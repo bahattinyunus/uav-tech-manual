@@ -183,6 +183,14 @@ Bu kılavuz, topluluk katkısıyla büyür. Yeni bakım prosedürleri, arıza se
   <strong>arch-yunus tarafından ⚔️ ile geliştirilmiştir.</strong>
 </div>
 
+<!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-AEROSPACE%20%26%20DEFENSE-0B3D91?style=for-the-badge" alt="Aerospace & Defense" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
